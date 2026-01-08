@@ -1,0 +1,25 @@
+crudgen:
+  entity-package: "com.camal.entities"
+  base-package: "com.camal.generated"
+  output-dir: "./generated-src/main/java"
+  overwrite: true
+  generate:
+    dto: true
+    mapper: true
+    repository: true
+    service: true
+    controller: true
+    support-files: true
+  exit-after-generate: true
+
+
+spring:
+  main:
+    web-application-type: none
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration
+      - org.springframework.boot.autoconfigure.orm.jpa.HibernateJpaAutoConfiguration
+
+
+
